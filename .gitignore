@@ -1,0 +1,19 @@
+# Secrets
+.env
+application-local.yml
+
+# Java / Maven
+target/
+*.class
+*.log
+HELP.md
+
+# Node / React
+node_modules/
+dist/
+.env.local
+
+# IDEs
+.idea/
+*.iml
+.vscode/
