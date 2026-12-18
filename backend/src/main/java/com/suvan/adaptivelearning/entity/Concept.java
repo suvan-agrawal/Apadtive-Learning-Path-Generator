@@ -53,4 +53,5 @@ public class Concept {
     }
 
     // getters only
+    public double getPInit() { return pInit; }
 }
