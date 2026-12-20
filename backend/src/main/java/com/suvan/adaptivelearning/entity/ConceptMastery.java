@@ -58,5 +58,21 @@ public class ConceptMastery {
         this.updatedAt = Instant.now();
     }
 
+    public Concept getConcept() {
+        return concept;
+    }
+
+    public AppUser getUser() {
+        return user;
+    }
+
+    public void setUser(AppUser user) {
+        this.user = user;
+    }
+
+    public void setConcept(Concept concept) {
+        this.concept = concept;
+    }
+
     // getters only
 }

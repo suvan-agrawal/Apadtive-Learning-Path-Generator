@@ -54,4 +54,16 @@ public class Concept {
 
     // getters only
     public double getPInit() { return pInit; }
+
+    public void setpInit(double pInit) {
+        this.pInit = pInit;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
 }
