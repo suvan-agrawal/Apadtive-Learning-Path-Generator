@@ -34,7 +34,7 @@ class ConceptMasteryRepositoryTest {
 
     @BeforeEach
     void setUp() {
-        Domain dsa = em.persist(new Domain("DSA", "dsa"));
+        Domain dsa = em.persist(new Domain("Test Domain", "test-domain"));
         user = em.persist(new AppUser("Test", "test@example.com", "hash"));
 
         for (int i = 1; i <= 15; i++) {
