@@ -71,4 +71,12 @@ public class KnowledgeGraph {
     public Optional<Long> nextConcept(Set<Long> mastered) {
         return unlockedConcepts(mastered).stream().findFirst();
     }
+
+        /** Concepts that became available because `justMastered` was just completed. */
+    public List<Long> newlyUnlocked(Long justMastered, Set<Long> masteredIncludingIt) {
+        return dependents.getOrDefault(justMastered, Set.of()).stream()
+                .filter(id -> !masteredIncludingIt.contains(id))
+                .filter(id -> isUnlocked(id, masteredIncludingIt))
+                .toList();
+    }
 }
