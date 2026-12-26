@@ -74,4 +74,19 @@ class KnowledgeGraphTest {
         Set<Long> all = Set.of(1L, 2L, 3L, 4L, 5L, 6L);
         assertThat(graph.nextConcept(all)).isEqualTo(Optional.empty());
     }
+
+        @Test
+    void masteringThreeUnlocksFourAndFive() {
+        assertThat(graph.newlyUnlocked(3L, Set.of(1L, 2L, 3L))).containsExactly(4L, 5L);
+    }
+
+    @Test
+    void masteringOneBranchOfDiamondUnlocksNothing() {
+        assertThat(graph.newlyUnlocked(4L, Set.of(1L, 2L, 3L, 4L))).isEmpty();
+    }
+
+    @Test
+    void masteringSecondBranchUnlocksTheJoin() {
+        assertThat(graph.newlyUnlocked(5L, Set.of(1L, 2L, 3L, 4L, 5L))).containsExactly(6L);
+    }
 }
