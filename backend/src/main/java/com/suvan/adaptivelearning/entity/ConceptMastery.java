@@ -70,6 +70,14 @@ public class ConceptMastery {
         this.user = user;
     }
 
+    public double getPKnown() {
+        return pKnown;
+    }
+
+    public int getAttempts() {
+        return attempts;
+    }
+
     public void setConcept(Concept concept) {
         this.concept = concept;
     }

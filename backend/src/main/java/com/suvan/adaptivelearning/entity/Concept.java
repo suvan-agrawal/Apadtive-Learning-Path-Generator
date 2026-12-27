@@ -63,6 +63,26 @@ public class Concept {
         return name;
     }
 
+    public Long getId() {
+        return id;
+    }
+
+    public String getDescription() {
+        return description;
+    }
+
+    public int getDifficulty() {
+        return difficulty;
+    }
+
+    public double getpInit() {
+        return pInit;
+    }
+
+    public Set<Concept> getPrerequisites() {
+        return prerequisites;
+    }
+
     public void setName(String name) {
         this.name = name;
     }
